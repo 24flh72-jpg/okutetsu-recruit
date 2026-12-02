@@ -129,6 +129,15 @@
         text-align:center;
       }
       .guarantee .wrap{padding-top:22px;padding-bottom:20px;}
+      /* PCでは帯を本文カラム幅に収め、両サイドに余白を残す */
+      @media(min-width:721px){
+        .guarantee{
+          max-width:680px;
+          margin:28px auto 0;
+          border:1px solid #b8933a;
+          border-radius:8px;
+        }
+      }
       .g-name{
         font-family:var(--serif);font-weight:700;font-size:13px;
         letter-spacing:.42em;color:#6d5510;margin:0 0 4px;
